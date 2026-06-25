@@ -1,0 +1,8 @@
+# Dependencies for the vLLM baseline eval (run_baselines.py).
+# Installed in a SEPARATE venv from the graft eval, because vLLM pins torch /
+# transformers versions tightly and can conflict with sae-lens + bitsandbytes.
+vllm>=0.6.3
+ninja          # required by vLLM/FlashInfer JIT kernel compilation at startup
+datasets>=2.20
+huggingface_hub
+hf_transfer

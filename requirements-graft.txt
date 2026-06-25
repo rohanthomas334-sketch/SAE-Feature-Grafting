@@ -1,0 +1,16 @@
+# Dependencies for the HF activation-grafting eval (graft_eval.py).
+# torch is provided by the RunPod pytorch base image (cu128). Do not reinstall it.
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.43
+sae-lens>=5.0
+datasets>=2.20
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+statsmodels
+tqdm
+huggingface_hub
+hf_transfer
